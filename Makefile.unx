@@ -27,7 +27,7 @@
 #  OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ########################################################################
 
-units     = sha1_mb sha256_mb sha512_mb md5_mb
+units     = sha1_mb sha256_mb sha512_mb md5_mb mh_sha1
 
 default: lib
 
