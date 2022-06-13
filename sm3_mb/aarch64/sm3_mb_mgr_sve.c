@@ -106,7 +106,7 @@ static int sm3_mb_mgr_do_jobs(SM3_MB_JOB_MGR * state)
 	len &= ~0xf;
 	blocks = len >> 4;
 
-	if (lanes >= maxjobs - 2) {
+	if (lanes >= 4 && (lanes >= maxjobs - 2)) {
 		sm3_mb_sve(blocks, lanes, job_vecs);
 	} else {
 		i = 0;
