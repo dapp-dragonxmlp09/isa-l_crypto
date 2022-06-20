@@ -98,7 +98,7 @@ static int md5_mb_mgr_do_jobs(MD5_MB_JOB_MGR * state)
 	// do not perform well (that is, better than neon) if the number
 	// lanes is less than single vector capacity minus 2
 	// Things might change for future micro-architecture
-	if (lanes >= maxjobs / 2 - 2) {
+	if (lanes >= 4 && lanes >= maxjobs / 2 - 2) {
 		md5_mb_sve(blocks, lanes, job_vecs);
 	} else {
 		i = 0;
