@@ -39,6 +39,7 @@ typedef enum {
         ISAL_CRYPTO_ERR_NULL_SRC = 2000,
         ISAL_CRYPTO_ERR_NULL_DST,
         ISAL_CRYPTO_ERR_NULL_CTX,
+        ISAL_CRYPTO_ERR_NULL_MGR,
         ISAL_CRYPTO_ERR_NULL_KEY,
         ISAL_CRYPTO_ERR_NULL_EXP_KEY,
         ISAL_CRYPTO_ERR_NULL_IV,
@@ -50,6 +51,9 @@ typedef enum {
         ISAL_CRYPTO_ERR_KEY_LEN,
         ISAL_CRYPTO_ERR_AUTH_TAG_LEN,
         ISAL_CRYPTO_ERR_AAD_LEN,
+        ISAL_CRYPTO_ERR_INVALID_FLAGS,
+        ISAL_CRYPTO_ERR_ALREADY_PROCESSING,
+        ISAL_CRYPTO_ERR_ALREADY_COMPLETED,
         /* add new error types above this comment */
         ISAL_CRYPTO_ERR_MAX /* don't move this one */
 } ISAL_CRYPTO_ERROR;
