@@ -62,6 +62,14 @@ asm_set_self_tests_status(int status);
 int
 _aes_self_tests(void);
 
+/**
+ * @brief Run SHA self tests
+ * @return  Self test result
+ * @retval  0 on success, 1 on failure
+ */
+int
+_sha_self_tests(void);
+
 #ifdef __cplusplus
 }
 #endif //__cplusplus
