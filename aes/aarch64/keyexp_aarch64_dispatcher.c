@@ -31,13 +31,13 @@
 #undef PROVIDER_BASIC
 #define PROVIDER_BASIC(a) (void *) 0
 
-DEFINE_INTERFACE_DISPATCHER(aes_keyexp_128)
+DEFINE_INTERFACE_DISPATCHER(_aes_keyexp_128)
 {
         unsigned long auxval = getauxval(AT_HWCAP);
         if ((auxval & (HWCAP_ASIMD | HWCAP_AES)) == (HWCAP_ASIMD | HWCAP_AES))
                 return PROVIDER_INFO(aes_keyexp_128_aes);
 
-        return PROVIDER_BASIC(aes_keyexp_128);
+        return PROVIDER_BASIC(_aes_keyexp_128);
 }
 
 DEFINE_INTERFACE_DISPATCHER(aes_keyexp_128_enc)
@@ -49,20 +49,20 @@ DEFINE_INTERFACE_DISPATCHER(aes_keyexp_128_enc)
         return PROVIDER_BASIC(aes_keyexp_128_enc);
 }
 
-DEFINE_INTERFACE_DISPATCHER(aes_keyexp_192)
+DEFINE_INTERFACE_DISPATCHER(_aes_keyexp_192)
 {
         unsigned long auxval = getauxval(AT_HWCAP);
         if ((auxval & (HWCAP_ASIMD | HWCAP_AES)) == (HWCAP_ASIMD | HWCAP_AES))
                 return PROVIDER_INFO(aes_keyexp_192_aes);
 
-        return PROVIDER_BASIC(aes_keyexp_192);
+        return PROVIDER_BASIC(_aes_keyexp_192);
 }
 
-DEFINE_INTERFACE_DISPATCHER(aes_keyexp_256)
+DEFINE_INTERFACE_DISPATCHER(_aes_keyexp_256)
 {
         unsigned long auxval = getauxval(AT_HWCAP);
         if ((auxval & (HWCAP_ASIMD | HWCAP_AES)) == (HWCAP_ASIMD | HWCAP_AES))
                 return PROVIDER_INFO(aes_keyexp_256_aes);
 
-        return PROVIDER_BASIC(aes_keyexp_256);
+        return PROVIDER_BASIC(_aes_keyexp_256);
 }
